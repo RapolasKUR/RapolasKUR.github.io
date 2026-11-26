@@ -6,41 +6,95 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Apie mane - Rapolas Kurapkaitis</title>
-  <meta name="description" content="Rapolas Kurapkaitis – automatikos inžinierius. Informacija apie profesinę veiklą, patirtį ir įgūdžius.">
-  <meta name="keywords" content="Rapolas Kurapkaitis, automatika, inžinerija, PLC, MATLAB, programavimas">
 
-  <!-- Favicons -->
+  <meta name="description" content="Rapolas Kurapkaitis – automatikos inžinierius">
+  <meta name="keywords" content="Automatika, PLC, MATLAB, programavimas">
+
   <link href="assets/img/Zenklas-Itampa.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="assets/img/Zenklas-Itampa.png" rel="apple-touch-icon">
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Poppins:wght@400;500;600;700&family=Raleway:wght@400;500;700&display=swap" rel="stylesheet">
 
-  <!-- Vendor CSS Files -->
+  <!-- CSS failai -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
   <link href="assets/css/custom.css" rel="stylesheet">
 
-  <!-- =======================================================
-  * Template Name: FolioOne
-  * Template URL: https://bootstrapmade.com/folioone-bootstrap-portfolio-website-template/
-  * Updated: Aug 23 2025 with Bootstrap v5.3.7
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <!--
+    Template Name: FolioOne
+    Author: BootstrapMade.com
+    License: https://bootstrapmade.com/license/
+  -->
+
+  <style>
+
+    /* 10 laboratorinis darbas - figuros */
+
+    .figuros {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 60px;
+      height: 160px;
+      margin-top: 20px;
+    }
+
+    .apskritimas {
+      width: 70px;
+      height: 70px;
+      background-color: #58c4e8;
+      border-radius: 50%;
+      animation: judejimas 3s infinite;
+    }
+
+    .trikampis {
+      width: 0;
+      height: 0;
+      border-left: 40px solid transparent;
+      border-right: 40px solid transparent;
+      border-bottom: 70px solid orange;
+      animation: sukimasis 5s linear infinite;
+    }
+
+    @keyframes judejimas {
+      0% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-30px);
+      }
+
+      100% {
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes sukimasis {
+      0% {
+        transform: rotate(0deg);
+      }
+
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+  </style>
+
 </head>
 
 <body class="about-page">
 
   <header id="header" class="header d-flex align-items-center light-background sticky-top">
+
     <div class="container position-relative d-flex align-items-center justify-content-between">
 
       <nav id="navmenu" class="navmenu">
@@ -50,37 +104,40 @@
           <li><a href="resume.html">Patirtis</a></li>
           <li><a href="services.html">Paslaugos</a></li>
           <li><a href="portfolio.html">Projektai</a></li>
+          <li><a href="competences.html">Kompetencijos</a></li>
           <li><a href="contact.html">Kontaktai</a></li>
         </ul>
+
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
 
       <div class="header-social-links">
-        <a href="#" class="twitter" aria-label="X"><i class="bi bi-twitter-x"></i></a>
-        <a href="#" class="facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-        <a href="#" class="instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-        <a href="#" class="linkedin" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
       </div>
 
     </div>
+
   </header>
 
   <main class="main">
 
-    <!-- About Section -->
+    <!-- Apie mane -->
+
     <section id="about" class="about section">
 
-      <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>Apie mane</h2>
-      </div><!-- End Section Title -->
+      </div>
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-        <!-- Intro + Photo -->
         <div class="row align-items-center justify-content-between gy-5 mb-5">
 
           <div class="col-lg-7" data-aos="fade-right" data-aos-delay="150">
+
             <div class="intro-content">
 
               <span class="eyebrow">Sveiki atvykę į mano svetainę</span>
@@ -110,6 +167,7 @@
               </p>
 
               <div class="cta-group">
+
                 <a href="portfolio.html" class="btn-ghost">
                   Mano projektai <i class="bi bi-arrow-up-right"></i>
                 </a>
@@ -117,175 +175,229 @@
                 <a href="resume.html" class="link-underline">
                   Mano CV <i class="bi bi-arrow-up-right"></i>
                 </a>
+
               </div>
 
             </div>
+
           </div>
 
-          <div class="col-lg-5" data-aos="zoom-in" data-aos-delay="250">
-  <figure class="profile-figure text-center text-lg-end">
-    <img
-      src="assets/img/apiemanefoto.jpg"
-      alt="Rapolo Kurapkaičio profilio nuotrauka"
-      class="img-fluid profile-photo">
-  </figure>
-</div>
+          <!-- Nuotrauka -->
+
+          <div class="col-lg-5">
+
+            <figure class="profile-figure text-center text-lg-end">
+
+              <img src="assets/img/apiemanefoto.jpg"
+                   alt="Rapolo Kurapkaičio nuotrauka"
+                   class="img-fluid profile-photo">
+
+            </figure>
+
+            <!-- Animuotos figuros -->
+
+            <div class="figuros" aria-hidden="true">
+              <div class="apskritimas"></div>
+              <div class="trikampis"></div>
+            </div>
+
+          </div>
 
         </div>
-        <!-- End Intro + Photo -->
 
       </div>
-    </section><!-- /About Section -->
 
-    <!-- Skills Section -->
+    </section>
+
+    <!-- Mano igudziai -->
+
     <section id="skills" class="skills section">
 
-      <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
+
         <h2>Mano įgūdžiai</h2>
+
         <p>
           Pagrindinės mano kompetencijos apima pramonės automatizavimą,
           programavimą, elektrotechniką ir inžinerinius skaičiavimus.
         </p>
-      </div><!-- End Section Title -->
+
+      </div>
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
         <div class="row g-4 skills-animation">
 
-          <!-- Skill 1 -->
-          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <!-- PLC -->
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up">
+
             <div class="skill-box">
+
               <h3>PLC programavimas</h3>
+
               <p>
                 Programuojamųjų loginių valdiklių taikymas
                 automatizuotų procesų valdymui.
               </p>
+
               <span class="text-end d-block">85%</span>
+
               <div class="progress">
-                <div
-                  class="progress-bar"
-                  role="progressbar"
-                  aria-valuenow="85"
-                  aria-valuemin="0"
-                  aria-valuemax="100">
+                <div class="progress-bar"
+                     role="progressbar"
+                     aria-label="PLC programavimas"
+                     aria-valuenow="85"
+                     aria-valuemin="0"
+                     aria-valuemax="100">
                 </div>
               </div>
+
             </div>
+
           </div>
 
-          <!-- Skill 2 -->
-          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <!-- MATLAB -->
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up">
+
             <div class="skill-box">
+
               <h3>MATLAB</h3>
+
               <p>
                 Matematiniai skaičiavimai, duomenų analizė,
                 modeliavimas ir grafikų sudarymas.
               </p>
+
               <span class="text-end d-block">90%</span>
+
               <div class="progress">
-                <div
-                  class="progress-bar"
-                  role="progressbar"
-                  aria-valuenow="90"
-                  aria-valuemin="0"
-                  aria-valuemax="100">
+                <div class="progress-bar"
+                     role="progressbar"
+                     aria-label="MATLAB"
+                     aria-valuenow="90"
+                     aria-valuemin="0"
+                     aria-valuemax="100">
                 </div>
               </div>
+
             </div>
+
           </div>
 
-          <!-- Skill 3 -->
-          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <!-- Elektrotechnika -->
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up">
+
             <div class="skill-box">
+
               <h3>Elektrotechnika</h3>
+
               <p>
                 Elektros grandinių analizė, schemų projektavimas
                 ir elektrinių įrenginių veikimo principai.
               </p>
+
               <span class="text-end d-block">85%</span>
+
               <div class="progress">
-                <div
-                  class="progress-bar"
-                  role="progressbar"
-                  aria-valuenow="85"
-                  aria-valuemin="0"
-                  aria-valuemax="100">
+                <div class="progress-bar"
+                     role="progressbar"
+                     aria-label="Elektrotechnika"
+                     aria-valuenow="85"
+                     aria-valuemin="0"
+                     aria-valuemax="100">
                 </div>
               </div>
+
             </div>
+
           </div>
 
-          <!-- Skill 4 -->
-          <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+          <!-- Python -->
+
+          <div class="col-md-6 col-lg-3" data-aos="fade-up">
+
             <div class="skill-box">
+
               <h3>Python</h3>
+
               <p>
                 Programavimo pagrindai, algoritmų kūrimas,
                 duomenų apdorojimas ir užduočių automatizavimas.
               </p>
+
               <span class="text-end d-block">75%</span>
+
               <div class="progress">
-                <div
-                  class="progress-bar"
-                  role="progressbar"
-                  aria-valuenow="75"
-                  aria-valuemin="0"
-                  aria-valuemax="100">
+                <div class="progress-bar"
+                     role="progressbar"
+                     aria-label="Python"
+                     aria-valuenow="75"
+                     aria-valuemin="0"
+                     aria-valuemax="100">
                 </div>
               </div>
+
             </div>
+
           </div>
 
         </div>
 
       </div>
 
-    </section><!-- /Skills Section -->
+    </section>
 
   </main>
+
+  <!-- Puslapio apacia -->
 
   <footer id="footer" class="footer">
 
     <div class="container">
+
       <div class="copyright text-center">
+
         <p>
-          © <span>Copyright</span>
-          <strong class="px-1 sitename">FolioOne</strong>
-          <span>All Rights Reserved</span>
+          © 2026
+          <strong class="px-1 sitename">Rapolas Kurapkaitis</strong>
+          Visos teisės saugomos.
         </p>
+
       </div>
 
       <div class="social-links d-flex justify-content-center">
-        <a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
-        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-linkedin"></i></a>
+
       </div>
 
       <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you've purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
-        Designed by
+
+        Sukurta naudojant
         <a href="https://bootstrapmade.com/">BootstrapMade</a>
         |
         <a href="https://bootstrapmade.com/tools/">DevTools</a>
+
       </div>
 
     </div>
+
   </footer>
 
-  <!-- Scroll Top -->
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
     <i class="bi bi-arrow-up-short"></i>
   </a>
 
-  <!-- Preloader -->
   <div id="preloader"></div>
 
-  <!-- Vendor JS Files -->
+  <!-- JS failai -->
+
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
@@ -296,8 +408,6 @@
   <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-
-  <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
 
 </body>
