@@ -377,3 +377,28 @@ main a:active {
     font-size: 14px;
   }
 }
+/* 5. Navigacijos juostos stilius */
+
+.header .navmenu {
+  background-color: #182b3a;
+  border: 1px solid #58c4e8;
+  border-radius: 20px;
+  padding: 8px 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* 5. Progreso juostų stilius */
+
+.skills .skill-box .progress {
+  height: 16px;
+  background-color: #263746;
+  border-radius: 12px;
+  border: 1px solid #58c4e8;
+  overflow: hidden;
+}
+
+.skills .skill-box .progress-bar {
+  background: linear-gradient(90deg, #176b91, #58c4e8);
+  border-radius: 12px;
+  box-shadow: 0 0 8px #58c4e8;
+}
