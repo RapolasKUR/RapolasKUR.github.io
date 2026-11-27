@@ -790,3 +790,184 @@ main a:active {
     animation: none;
   }
 }
+
+/* ==========================================
+   11 LABORATORINIS DARBAS
+   JAVASCRIPT FORMOS
+   ========================================== */
+
+/* Formos laukeliai */
+
+#kontaktForma .form-control {
+  border-radius: 10px;
+  padding: 12px 15px;
+  border: 1px solid #304552;
+  background-color: #16252e;
+  color: #ffffff;
+  transition: border-color 0.3s ease;
+}
+
+/* Aktyvus laukelis */
+
+#kontaktForma .form-control:focus {
+  border-color: #58c4e8;
+  box-shadow: none;
+}
+
+/* Laukeliu pavadinimai */
+
+#kontaktForma label {
+  color: #ffffff;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+/* Klaidu pranesimai */
+
+#kontaktForma small {
+  font-size: 13px;
+  color: #ff6262 !important;
+  display: block;
+  margin-top: 5px;
+}
+
+/* Siuntimo mygtukas */
+
+#siusti {
+  background-color: #176b91;
+  color: #ffffff;
+  border: 1px solid #58c4e8;
+  border-radius: 30px;
+  padding: 12px 30px;
+  margin: 5px;
+}
+
+#siusti:not(:disabled):hover {
+  background-color: #58c4e8;
+  color: #101820;
+}
+
+/* Neaktyvus siuntimo mygtukas */
+
+#siusti:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  pointer-events: none;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Isvalymo mygtukas */
+
+#isvalyti {
+  background-color: #243746;
+  color: #ffffff;
+  border: 1px solid #58c4e8;
+  border-radius: 30px;
+  padding: 12px 30px;
+  margin: 5px;
+}
+
+#isvalyti:hover {
+  background-color: #176b91;
+}
+
+/* Pateiktu duomenu blokas */
+
+#rezultatai:not(:empty) {
+  background-color: #16252e;
+  border: 1px solid #58c4e8;
+  border-radius: 12px;
+  padding: 20px;
+  color: #ffffff;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+/* Vertinimu vidurkis */
+
+#vidurkis:not(:empty) {
+  background-color: #203440;
+  color: #58c4e8;
+  border-radius: 12px;
+  padding: 15px;
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+/* Pritaikymas telefonams */
+
+@media (max-width: 576px) {
+
+  #siusti,
+  #isvalyti {
+    width: 100%;
+    margin: 5px 0;
+  }
+
+  #rezultatai:not(:empty) {
+    padding: 15px;
+  }
+
+  #vidurkis:not(:empty) {
+    font-size: 18px;
+  }
+
+}
+
+/* ==========================================
+   12 LABORATORINIS DARBAS
+   ========================================== */
+
+/* Busenos pasirinkimo pavadinimas */
+
+.busenos-label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  color: #c0d0da;
+  font-size: 13px;
+}
+
+/* Busenos pasirinkimo laukelis */
+
+.busenos-pasirinkimas {
+  width: 100%;
+  padding: 10px;
+  background-color: #16252e;
+  color: #ffffff;
+  border: 1px solid #58c4e8;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.busenos-pasirinkimas:hover {
+  background-color: #304552;
+}
+
+.busenos-pasirinkimas:focus {
+  outline: 2px solid #58c4e8;
+}
+
+/* Sklandus progreso juostos judejimas */
+
+.xp-progress-fill {
+  transition: width 0.5s ease;
+}
+
+/* Kategoriju spalvos */
+
+.planned .busenos-pasirinkimas {
+  border-color: #f4b860;
+}
+
+.learning .busenos-pasirinkimas {
+  border-color: #58c4e8;
+}
+
+.completed .busenos-pasirinkimas {
+  border-color: #65c99a;
+}
